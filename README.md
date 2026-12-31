@@ -7,6 +7,7 @@ Meneghini at two Linux storage conferences, organized by event and year:
 
 - **ALPSS** – 2022 through 2026
 - **LSFMM** (Linux Storage, Filesystem & Memory Management Conference) – 2022 through 2026
+- **NVMexpress** – other NVM Express presentations
 
 The slides cover topics in the NVMe / Linux storage subsystem space, including
 multipathing and queue depth, abort/cancel command handling, FPIN (Firmware
@@ -45,7 +46,6 @@ or any later version (SPDX: `GPL-3.0-or-later`). See
   - [Device Identification](#device-identification)
   - [NVMe Multipath](#nvme-multipath)
   - [NVMe/TCP Boot](#nvmetcp-boot)
-  - [TPAR Fabric Abort](#tpar-fabric-abort)
 - [LSFMM 2024](#lsfmm-2024)
   - [NVMe Cancel and FPIN](#nvme-cancel-and-fpin)
   - [NVMe Multipath Queue Depth](#nvme-multipath-queue-depth)
@@ -58,6 +58,10 @@ or any later version (SPDX: `GPL-3.0-or-later`). See
   - [udev Symlinks](#udev-symlinks)
 - [LSFMM 2026](#lsfmm-2026)
   - [NVMe/TCP Boot](#nvmetcp-boot-lsfmm-2026)
+
+### NVMexpress
+
+- [TPAR Fabric Abort](#tpar-fabric-abort)
 
 ## Presentations
 
@@ -123,10 +127,6 @@ or any later version (SPDX: `GPL-3.0-or-later`). See
 
 [LSFMM_2023/NVMe-TCP-Boot.pdf](LSFMM_2023/NVMe-TCP-Boot.pdf)
 
-#### TPAR Fabric Abort
-
-[LSFMM_2023/TPAR-Fabric_Abort_3a.pdf](LSFMM_2023/TPAR-Fabric_Abort_3a.pdf)
-
 ### LSFMM 2024
 
 #### NVMe Cancel and FPIN
@@ -168,3 +168,9 @@ or any later version (SPDX: `GPL-3.0-or-later`). See
 #### NVMe/TCP Boot
 
 [LSFMM_2026/LSFMM_2026_NVMe_TCP_Boot.pdf](LSFMM_2026/LSFMM_2026_NVMe_TCP_Boot.pdf)
+
+### NVMexpress
+
+#### TPAR Fabric Abort
+
+[NVMexpress/TPAR-Fabric_Abort_3a.pdf](NVMexpress/TPAR-Fabric_Abort_3a.pdf)
