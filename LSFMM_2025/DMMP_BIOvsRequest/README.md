@@ -1,22 +1,28 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <!-- Copyright (C) 2026 John Meneghini <john.a.meneghini@gmail.com> All rights reserved. -->
-# Test Results
+# DMMP Performance Tests
 
-This repository contains the preliminary test results and measurements from the Red Hat IO Performance lab.
+DMMP currently supports two different kernel IO interfaces: the BIO
+interface (struct bio) and the Request interface (struct request). By
+default DMMP uses the Request interface and over the years much work has been
+done test and improve the performance of the DMMP Request interface. DMMP can
+also be manually configured to use the BIO interface. The DMMP BIO interface is
+supported but little work has been done to test and improve its performance.
+DMMP is currently the only upstream component which continues to use the
+Request interfacefor submitting IO.
 
-These tests were written and the results prepared by Samuel Petrovic <spetrovi@redhat.com>.
+At the ALPSS 2024 conference last October we discussed the possibility of
+deprecating and eventually removing support the Request interface as kernel
+API. Such a change could impact DMMP so I was asked if Red Hat would be willing
+to support the effort by measuring the performance of DMMP's BIO interface[3]
+and comparing it to its Request based performance. Having such a comparative
+performance analysis would be very helpful in determining what further changes
+might be needed to move DMMP away from using the Request interface. This would
+help with the overall effort to improve BIO interface performance and
+eventually remove support for Request based IO as a kernel API.
 
-Samuel gets all of the credit for this work.
+Here are the preliminary test results and measurements from the Red Hat IO
+Performance lab. Presented by John Meneghini <jmeneghi@redhat.com>
 
-## To publish these results:
-
-```
-cd ..
-rm DMMP_BIOvsRequest.tgz
-tar --exclude="DMMP_BIOvsRequest/.git" --exclude="DMMP_BIOvsRequest/README.md" --exclude="DMMP_BIOvsRequest/notes.txt" -cvzf DMMP_BIOvsRequest.tgz DMMP_BIOvsRequest/
-kinit jmeneghi@IPA.REDHAT.COM
-scp DMMP_BIOvsRequest.tgz jmeneghi@people.redhat.com:public_html/LSFMM_2025
-```
-
-Then ssh to jmeneghi@people.redhat.com and untar the tarball.
+[https://people.redhat.com/~jmeneghi/LSFMM_2025/DMMP_BIOvsRequest](https://people.redhat.com/~jmeneghi/LSFMM_2025/DMMP_BIOvsRequest/)
 
