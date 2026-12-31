@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Copyright (C) 2026 John Meneghini <john.a.meneghini@gmail.com> All rights reserved. -->
 # Test Results
 
 This repository contains the preliminary test results and measurements from the Red Hat IO Performance lab.
